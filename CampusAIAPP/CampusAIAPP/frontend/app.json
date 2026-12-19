@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "CampusAIAPP",
+    "slug": "campusaiapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#1A0A0F"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.campusaiapp.beauty"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1A0A0F"
+      },
+      "package": "com.campusaiapp.beauty"
+    },
+    "extra": {
+      "apiUrl": "http://localhost:5000/api"
+    }
+  }
+}
